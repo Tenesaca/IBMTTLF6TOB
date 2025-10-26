@@ -139,15 +139,12 @@ class _SexoPageState extends State<SexoPage> {
       _isLoading = true; // Inicia la carga
     });
     try {
-<<<<<<< HEAD
       final response = await http.get(Uri.parse('https://educaysoft.org/ibm6b/app/controllers/SexoController.php?action=api'));
-=======
       final response = await http.get(
         Uri.parse(
           'https://educaysoft.org/apple6b/app/controllers/SexoController.php?action=api',
         ),
       );
->>>>>>> 8bf4f60b626fa305cfbcff9ddf4910bce1cea6d5
       if (response.statusCode == 200) {
         final List<dynamic> data = json.decode(response.body);
         setState(() {
